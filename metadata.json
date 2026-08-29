@@ -1,0 +1,6 @@
+{
+  "name": "Eğitim ve Proje Yönetim Sistemi",
+  "description": "TÜBİTAK/TEKNOFEST ve Erasmus proje geliştirme, yapay zeka ders planı ve ödev değerlendirme, öğrenci ve staj takip platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
